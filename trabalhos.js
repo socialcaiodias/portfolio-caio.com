@@ -71,5 +71,41 @@ window.TRABALHOS = [
     video: "videos/marcos-alexandre.mp4",
     capa: "videos/marcos-alexandre.jpg",
     horizontal: true
+  },
+  {
+    titulo: "Larguei o Delivery — Ep. 01",
+    cliente: "Projeto autoral",
+    tipo: "IA",
+    formato: "Série animada autoral · IA",
+    metrica: "",
+    video: "videos/ia-larguei-o-delivery.mp4",
+    capa: "videos/ia-larguei-o-delivery.jpg"
+  },
+  {
+    titulo: "Natal de confeitaria",
+    cliente: "alternative.ia",
+    tipo: "IA",
+    formato: "alternative.ia · Vídeo com IA (demo)",
+    metrica: "",
+    video: "videos/ia-confeitaria-natal.mp4",
+    capa: "videos/ia-confeitaria-natal.jpg"
+  },
+  {
+    titulo: "Confraternização de fim de ano",
+    cliente: "alternative.ia",
+    tipo: "IA",
+    formato: "alternative.ia · Vídeo com IA (demo)",
+    metrica: "",
+    video: "videos/ia-bar-fim-de-ano.mp4",
+    capa: "videos/ia-bar-fim-de-ano.jpg"
+  },
+  {
+    titulo: "Cabelo pronto pras festas",
+    cliente: "alternative.ia",
+    tipo: "IA",
+    formato: "alternative.ia · Vídeo com IA (demo)",
+    metrica: "",
+    video: "videos/ia-salao-fim-de-ano.mp4",
+    capa: "videos/ia-salao-fim-de-ano.jpg"
   }
 ];
